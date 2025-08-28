@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULASAN FILM</title>
+</head>
+<body>
+    <form name="ulasfilm">
+        <label for="Username">
+            Nama :
+            <input type="text" name="username" id="username">
+        </label>
+        <label for="Namafilm">
+            Film yang diulas :
+            <input type="text" name="namafilm" id="namafilm">
+        </label>
+        <label for="Ulasan">
+            Ulasan :
+            <textarea name="ulasan" id="ulasan" cols="30" rows="10"></textarea>
+        </label>
+        <input type="submit" value="submit">
+    </form>
+    <div id="list-ulasan"></div>
+    <script src="main.js"></script>
+</body>
+</html>
