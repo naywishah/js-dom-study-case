@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #39d453, #07970e);
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: #334155;
+    line-height: 1.6;
+}
+
+body::before {
+    content: 'ULASAN FILM';
+    display: block;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 600;
+    color: #fcfdfd;
+    margin-bottom: 40px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+form[name="ulasfilm"] {
+    background: white;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    max-width: 600px;
+    margin: 0 auto 40px;
+    border: 1px solid #e2e8f0;
+}
+
+label {
+    display: block;
+    margin-bottom: 20px;
+    font-weight: 500;
+    color: #475569;
+    font-size: 15px;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 12px 16px;
+    margin-top: 6px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    transition: border-color 0.2s ease;
+    background: #eef3ee;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #13f75f;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+input[type="submit"] {
+    background: #0bf10b;
+    color: white;
+    border: none;
+    padding: 12px 32px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: 100%;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover {
+    background: #206903;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+
+#list-ulasan {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+
+.ulasan-item {
+    background: white;
+    padding: 24px;
+    margin-bottom: 16px;
+    border-radius: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e2e8f0;
+    transition: box-shadow 0.2s ease;
+}
+
+.ulasan-item:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.nama-user {
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.nama-film {
+    font-weight: 500;
+    color: #3b82f6;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.text-ulasan {
+    color: #64748b;
+    background: #f8fafc;
+    padding: 16px;
+    border-radius: 8px;
+    border-left: 3px solid #3b82f6;
+}
+
+#list-ulasan {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#list-ulasan:empty::after {
+    content: 'Belum ada ulasan';
+    display: block;
+    text-align: center;
+    color: #999;
+    padding: 20px;
+}
+
+.ulasan-card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.ulasan-card h1 {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.ulasan-card p:first-of-type {
+    font-size: 14px;
+    color: #14c923;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.ulasan-card p:last-of-type {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.4;
+}
+
+#list-ulasan:empty::after {
+    content: 'Belum ada ulasan';
+    display: block;
+    text-align: center;
+    color: #999;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px 15px;
+    }
+    
+    form[name="ulasfilm"] {
+        padding: 24px;
+    }
+    
+    body::before {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+}
